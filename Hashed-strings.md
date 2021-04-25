@@ -43,3 +43,35 @@ C:\BF2_ModTools\ToolsFL\bin>hash.exe CyclePlayback
 C:\BF2_ModTools\ToolsFL\bin>hash.exe -i 0x4d5af670 -c=a-z._
 ```
 You'll notice that this takes a long time and therefore it is not a terribly practical solution for reverse hash lookup. But I did use this technique to successfully lookup the PSP-only ODF property of 'IsJedi'. 
+
+<details><summary>more details</summary>
+If you cannot find the string you are looking for, the inverse lookup feature will present you with several other values that you could use in it's place and still have things 'work' correctly. 
+
+For example, in the case of the 'CyclePlayback' property mentioned in the example above; we could have used in its place one of the results of the inverse lookup:
+```
+Z:\BF2_ModTools\ToolsFL\bin>hash.exe -i 0x4d5af670 -c=a-z
+        Length:1:
+        Length:2:
+        Length:3:
+        Length:4:
+        Length:5:
+        Length:6:
+        Length:7:
+        Length:8:
+0x4d5af670 /* "atkucyoq" */
+0x4d5af670 /* "bdfvyxtz" */
+0x4d5af670 /* "blxbkgyf" */
+0x4d5af670 /* "ctjwtsxp" */
+0x4d5af670 /* "ctpxayzf" */
+0x4d5af670 /* "dmzflszs" */
+0x4d5af670 /* "dtytbqlk" */
+0x4d5af670 /* "duumphkq" */
+0x4d5af670 /* "dvpvhmue" */
+0x4d5af670 /* "ebfztjxl" */
+0x4d5af670 /* "eofdkfrd" */
+0x4d5af670 /* "fsyeddxp" */
+0x4d5af670 /* "gdaidwmx" */
+0x4d5af670 /* "glejtviv" */
+...
+```
+</details>

@@ -2,14 +2,25 @@
 
 This is a space to post and link to documentation related to modding Star Wars Battlefront and Star Wars Battlefront II.
 
-[SWBF Gamers forums (SWBF 2004)](http://www.swbfgamers.com/)
+## Star Wars Battlefront (2004) Forums
+[Getting Started modding SWBF (2004)](http://www.swbfgamers.com/index.php?board=49.0)
 
-[Gametoast forums (SWBFII 2005)](http://gametoast.com)
+[SWBF Gamers Home Page (SWBF 2004)](http://www.swbfgamers.com/)
 
 
-[Star Wars Battlefront II modding Everything you need to know (GT thread)](http://gametoast.com/viewtopic.php?f=27&t=13806)
 
-### Discord servers
+## Star Wars Battlefront II (2005) Forums
+[Getting Started Modding SWBFII (2005)](http://gametoast.com/viewtopic.php?f=27&t=13806)
+
+[Gametoast Home Page (SWBFII 2005)](http://gametoast.com)
+
+
+## Online Documentation SWBFII (2005)
+[Star Wars Battlefront II modtools online documentation (html)](https://sites.google.com/site/swbf2modtoolsdocumentation/)
+
+
+
+## Discord servers
 GT community https://discord.gg/ZhVwGF6s
 
 SWBFII Console mods https://discord.gg/2h2fg5dX 

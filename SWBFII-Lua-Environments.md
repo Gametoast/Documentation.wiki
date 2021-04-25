@@ -1,5 +1,5 @@
 # Lua in SWBFII
-Star Wars Battlefront II uses [Lua 5.0.2](https://www.lua.org/manual/5.0/) as an easier (than C++) method of interacting with the underlying game engine.
+Star Wars Battlefront II uses [Lua 5.0.2](https://www.lua.org/manual/5.0/) as an easier (than C++) method of interacting with the underlying game engine ([Lua 5.0.2 binaries have been posted here](https://github.com/Gametoast/Documentation/tree/main/StarWarsBattlefrontII/LuaPrograms) if you wish to use/play with the Lua 5.0.2 interpreter on your PC).
 
 There are 2 Lua environments in the SWBFII game.
 1. The Menu/shell Lua space.

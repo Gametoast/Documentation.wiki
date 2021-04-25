@@ -3,12 +3,12 @@ The modtools shipped with batch files and a program called 'Modtools VisualMunge
 
 There is another GUI tool created by modder 'Marth8880' called [ZeroMunge](https://github.com/Gametoast/ZeroMunge) which can also be used for the build/munge process.
 
-These programs have the benefit of copying yout build output to your game's addon folder.
+These programs have the benefit of copying your build output to your game's addon folder.
 
 ## Building from the Command line
 You can also build from the command line. Although you'll have to manually copy your files over to where you want them after they are built.
 
-To start learning how to build/munge from the command line open up a CMD terminal in your 'data_ABC\_BUILD' folder and type in:
+To start learning how to build/munge from the command line open up a CMD terminal in your ```data_ABC\_BUILD``` folder and type in:
 ```munge.bat /help```
 
 You will see the following reply:
@@ -45,7 +45,7 @@ Typically one does not need to build shell.lvl. But if you find yourself in need
 C:\BF2_ModTools\data_ABC\_BUILD>munge.bat /platform PC
 ```
 
-### Selectively munging / building parts of the mod
+# Selectively munging / building parts of the mod
 
 #### To munge just your 'sides'
 ```

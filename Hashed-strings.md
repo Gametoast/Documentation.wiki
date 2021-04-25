@@ -42,7 +42,7 @@ C:\BF2_ModTools\ToolsFL\bin>hash.exe CyclePlayback
 ```
 C:\BF2_ModTools\ToolsFL\bin>hash.exe -i 0x4d5af670 -c=a-z._
 ```
-You'll notice that this takes a long time and therefore it is not a terribly practical solution for reverse hash lookup. But I did use this technique to successfully lookup the PSP-only ODF property of 'IsJedi'. 
+You'll notice that this takes a long time and therefore it is not a terribly practical solution for reverse hash lookup. This technique was used to successfully lookup the PSP-only ODF property of 'IsJedi' (was successful because of it's short length). 
 
 <details><summary>more details</summary>
 If you cannot find the string you are looking for, the inverse lookup feature will present you with several other values that you could use in it's place and still have things 'work' correctly. 

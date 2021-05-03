@@ -10,7 +10,7 @@ This is a space to post and link to documentation related to modding Star Wars B
 
 
 ## Star Wars Battlefront II (2005) Forums
-[Getting Started Modding SWBFII (2005)](http://gametoast.com/viewtopic.php?f=27&t=13806)
+[All You Need To Know Modding SWBFII (2005)](http://gametoast.com/viewtopic.php?f=27&t=13806)
 
 [Gametoast Home Page (SWBFII 2005)](http://gametoast.com)
 

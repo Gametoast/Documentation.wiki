@@ -4,6 +4,11 @@ The console versions of Star Wars Battlefront 2 have been confirmed to work well
 1. [PCSX2](https://pcsx2.net/)
 1. [xemu](https://xemu.app/)
 
+## Extracting original game from ISO
+We can use Windows 10 to extract the game contents (iso file).
+1. Right click on game ISO, select 'Mount'
+1. Once mounted, drag and drop the contents of the mounted iso to a folder called 'StarWarsBattlefront2' ( or 'StarWarsBattlefront' if you're targeting SWBF1 [2004])
+
 ## Building an image to use in emulation
 When modding, we'll end up modifying the game files under _LVL_XBOX,_LVL_PSP, or _LVL_PS2 (unless you are doing an XBOX DLC mod). And if we want to play the game with these changes, we'll (usually) need to build an image for the emulator to play.
 

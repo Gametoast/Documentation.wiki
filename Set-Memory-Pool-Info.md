@@ -29,9 +29,9 @@ _'**How to Count**' == 'Best Guess as how to count'_
 |SetMemoryPoolSize("EntityCloth",17)| 1 per cloth dude |84 
 |SetMemoryPoolSize("EntityDefenseGridTurret",0)| ??|10 
 |SetMemoryPoolSize("EntityDroid",8)| ??|1 
-|SetMemoryPoolSize("EntityDroideka",0)| ??| 22 
+|SetMemoryPoolSize("EntityDroideka",0)| is this necessary?| 22 
 |SetMemoryPoolSize("EntityFlyer",10)|Jetpacks, \_fly\_ | 140 
-|SetMemoryPoolSize("EntityHover",10)| \_hover\_, +emperror? |74 
+|SetMemoryPoolSize("EntityHover",10)| \_hover\_, +hover dudes |74 
 |SetMemoryPoolSize("EntityLight",100)| 'Light' in .lgt files| 19 
 |SetMemoryPoolSize("EntityMine",16)| is this really necessary? |13 
 |SetMemoryPoolSize("EntityPortableTurret",20)| is this really necessary? |8 

@@ -6,7 +6,7 @@ If you know what any of the 'unknowns (??)' are, please edit this page annotatin
 
 _'**How to Count**' == 'Best Guess as how to count'_
 
-|**MemoryPool**  | **How to count** | **occurs in #files**|
+|MemoryPool  | How to count | occurs in #files|
 |-------------------|----------|---------------|
 |SetMemoryPoolSize("AcklayData",6)| # Of Acclay | 1 
 |SetMemoryPoolSize("ActiveRegion",12)| ?? | 8 
@@ -35,7 +35,7 @@ _'**How to Count**' == 'Best Guess as how to count'_
 |SetMemoryPoolSize("EntityLight",100)| 'Light' in .lgt files| 19 
 |SetMemoryPoolSize("EntityMine",16)| is this really necessary? |13 
 |SetMemoryPoolSize("EntityPortableTurret",20)| is this really necessary? |8 
-|SetMemoryPoolSize("EntityRemoteTerminal",12)| ?? | 12 
+|SetMemoryPoolSize("EntityRemoteTerminal",12)| Turret Consoles (Like in space) | 12 
 |SetMemoryPoolSize("EntitySoldier",guyCnt)| ?? | 4 
 |SetMemoryPoolSize("EntitySoundStatic",10)| 'Sound' in .lyr .world files|  100 
 |SetMemoryPoolSize("EntitySoundStream",10)| 'SoundStream' in .rgn files| 93 
@@ -56,7 +56,7 @@ _'**How to Count**' == 'Best Guess as how to count'_
 |SetMemoryPoolSize("PathFollower",unitCnt)| ?? | 84 
 |SetMemoryPoolSize("PathNode",100)| 'Node', in .pth files| 106 
 |SetMemoryPoolSize("PathRequest",unitCnt)| ?? | 1 
-|SetMemoryPoolSize("RedOmniLight",130)| ?? | 12 
+|SetMemoryPoolSize("RedOmniLight",130)| ODF omnilights/flashing lights/lens flare | 12 
 |SetMemoryPoolSize("ShieldEffect",4)| ?? | 41 
 |SetMemoryPoolSize("SoundSpaceRegion",10)| 'SoundSpace', in .rgn files | 50  
 |SetMemoryPoolSize("TentacleSimulator",10)| ?? | 57 
@@ -65,5 +65,6 @@ _'**How to Count**' == 'Best Guess as how to count'_
 |SetMemoryPoolSize("UnitAgent",unitCnt)| 1 per dude |91 
 |SetMemoryPoolSize("UnitController",unitCnt)| 1 per dude | 115 
 |SetMemoryPoolSize("Weapon",wpnCnt)| 1 per dude | 135
+
 
 _** Check the Modtools debugger exe log file for suggestions on memory pool sizes._

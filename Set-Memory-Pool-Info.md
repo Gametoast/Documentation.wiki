@@ -8,7 +8,7 @@ _'**How to Count**' == 'Best Guess as how to count'_
 
 |MemoryPool  | How to count | occurs in #files|
 |-------------------|----------|---------------|
-|SetMemoryPoolSize("AcklayData",6)| # Of Acclay | 1 
+|SetMemoryPoolSize("AcklayData",6)| # Of Acklay | 1 
 |SetMemoryPoolSize("ActiveRegion",12)| ?? | 8 
 |SetMemoryPoolSize("Aimer",wpnCnt)| 1 per dude |126 
 |SetMemoryPoolSize("AmmoCounter",wpnCnt)| 1 per dude |103 

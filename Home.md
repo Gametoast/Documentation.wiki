@@ -1,9 +1,13 @@
 # Welcome to the Gametoast Documentation wiki!
 
 This is a space to post and link to documentation related to modding Star Wars Battlefront and Star Wars Battlefront II.
-## Source Code (Lua) 
+## Game Source Code (Lua) 
 * [SWBF (2004)](https://github.com/Gametoast/Documentation/tree/main/StarWarsBattlefront/SourceCode)
 * [SWBFII (2005)](https://github.com/Gametoast/Documentation/tree/main/StarWarsBattlefrontII/SourceCode)
+
+## Lua API
+ * [Lua 4.0 Reference _SWBF1_](https://www.lua.org/manual/4.0/manual.html)
+ * [Lua 5.0 Reference _SWBF2_](https://www.lua.org/manual/5.0/manual.html) 
 
 ## Star Wars Battlefront (2004) Forums
 [Getting Started modding SWBF (2004)](http://www.swbfgamers.com/index.php?board=49.0)

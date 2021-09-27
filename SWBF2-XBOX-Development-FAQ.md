@@ -23,6 +23,7 @@ Loadscreen hangs often occur due to running out of memory. Try the following:
 * Reduce texture sizes. Max size texture on XBOX should typically be 512x512, you may want to make an exception in certain circumstances. In practice, 256x256 is fine.
 * Use the memory pool tuning technique [here](https://www.youtube.com/watch?v=LVhKMDW22AY&t=1882s)
 * Reduce Model memory. Either by modifying the models or by removing them from your map.
+* Reduce size/complexity of your terrain by flattening out parts the player is unlikely to see.
 * Load fewer units and vehicles to see if you can get your mod to load.
 * Reduce Unit count (when calling ```SetupTeams()``` )
 

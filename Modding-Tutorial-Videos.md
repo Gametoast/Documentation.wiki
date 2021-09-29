@@ -5,3 +5,6 @@
 [Shaymin 'Porting addon map from PC to XBOX DLC'](https://www.youtube.com/watch?v=JyczD6Jzvzs)
 
 [BAD_AL 'Porting addon map from PC to Alt Addon system and DLC package'](https://youtu.be/LVhKMDW22AY)
+
+## Soundstreams
+[Marth Sound tutorial](http://gametoast.com/viewtopic.php?f=27&t=31166&view=unread#p513829)

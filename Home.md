@@ -9,6 +9,10 @@ This is a space to post and link to documentation related to modding Star Wars B
  * [Lua 4.0 Reference _SWBF1_](https://www.lua.org/manual/4.0/manual.html)
  * [Lua 5.0 Reference _SWBF2_](https://www.lua.org/manual/5.0/manual.html) 
 
+## ModTools
+ * [Battlefront I](https://www.swbfgamers.com/index.php?action=downloads;sa=view;down=1219) (May need FireFox to download) 
+ * [Battlefront II](https://www.moddb.com/games/star-wars-battlefront-ii/downloads/star-wars-battlefront-ii-mod-tools-pc)
+
 ## Star Wars Battlefront (2004) Forums
 [Getting Started modding SWBF (2004)](http://www.swbfgamers.com/index.php?board=49.0)
 

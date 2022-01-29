@@ -29,6 +29,7 @@ This is a space to post and link to documentation related to modding Star Wars B
 ## Online Documentation SWBFII (2005)
 [Star Wars Battlefront II modtools online documentation (html)](https://sites.google.com/site/swbf2modtoolsdocumentation/)
 
+[psychofred's docs](http://www.secretsociety.com/forum/downloads/)
 
 
 ## Discord servers

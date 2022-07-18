@@ -33,7 +33,7 @@ This is a space to post and link to documentation related to modding Star Wars B
 [psych0fred's docs](http://www.secretsociety.com/forum/downloads/)
 
 ## Official support for Star Wars Games
-https://support.starwars.com/hc/en-us/articles/360000693226-Where-can-I-find-updates-and-patches-for-STAR-WARS-games-
+https://support.starwars.com/hc/en-us/articles/360000693226-Where-can-I-find-updates-and-patches-for-STAR-WARS-games-  (use firefox to access the links)
 
 ## Discord servers
 GT community https://discord.gg/ZhVwGF6s

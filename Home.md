@@ -9,6 +9,8 @@ This is a space to post and link to documentation related to modding Star Wars B
  * [Lua 4.0 Reference _SWBF1_](https://www.lua.org/manual/4.0/manual.html)
  * [Lua 5.0 Reference _SWBF2_](https://www.lua.org/manual/5.0/manual.html) 
  * [General '_quick_' Lua Tutorial](https://learnxinyminutes.com/docs/lua/)
+ * [ScriptCB_ functions](https://github.com/BAD-AL/SWBF2_Xbox_mod_effort/blob/master/Documentation/ScriptFunctions/ScriptFunctions.PC.txt)
+ * [Lua API for Star Wars Battlefront II ](https://github.com/Gametoast/SWBF2-Lua-API)
 
 ## ModTools
  * [Battlefront I](https://www.swbfgamers.com/index.php?action=downloads;sa=view;down=1219) (May need FireFox to download) 

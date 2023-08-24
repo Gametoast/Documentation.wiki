@@ -8,3 +8,11 @@
 
 ## Soundstreams
 [Marth Sound tutorial](http://gametoast.com/viewtopic.php?f=27&t=31166&view=unread#p513829)
+
+## PSP specific 
+[Debugging via PPSSPP](https://youtu.be/kGWtWysfVUY)
+
+## Tools
+[Zero Munge](https://youtu.be/7fe1N4tQ4gk)
+[LVL Tool](https://youtu.be/HadtmfZm8XU)
+[Alt Addon System for PSP/PS2/XBOX ](https://youtu.be/HyGFpVQ9VHQ)

@@ -1,4 +1,4 @@
-You can run/test SWBF2 mods on either modded XBOX 360 or modded Original XBOX hardware.
+You can run/test SWBF2 mods on either modded XBOX 360, modded Original XBOX hardware or the [XEMU emulator](https://xemu.app/).
 
 [XBOX specific Porting tutorials can be found on this page](https://github.com/Gametoast/Documentation/wiki/Modding-Tutorial-Videos)
 
@@ -6,10 +6,12 @@ You can run/test SWBF2 mods on either modded XBOX 360 or modded Original XBOX ha
 * RGH XBOX 360 systems don't always start up quickly due to the nature of how the RGH works.
 * Older (Phat) RGH 360 models tend to have very loud fan noise, you'll probably be happier with a slim Xbox 360.
 
-## Is it easier to develop against a modded OG Xbox or RGH Modded Xbox 360?
+## Is it easier to develop against a modded OG Xbox, RGH Modded Xbox 360 or XEMU?
 For this it depends on which part of development you are doing. 
 * If you're trying to debug a loadscreen hang/crash then OG XBOX hardware is easier because XBOX 360 RGH systems do not restart as quickly. 
 * If you are just tweaking some things then it can be easier to develop against RGH 360 using a USB stick (because you don't need to recycle console power to apply your changes; simply press the Xbox button to return to the 360 dash, remove USB drive, place new files, re-insert USB drive, re-load game through xexmenu).
+* XEMU is easier to develop against when creating an entirely new ISO (you can use [extract-xiso](https://github.com/XboxDev/extract-xiso) to create the image); but you can also develop an installer if you FTP the files to the XEMU HDD.
+* You can also boot an image with XEMU and FTP stuff to the HDD like in [this video](https://www.youtube.com/watch?v=RdnhiXPdlgE).
 
 ## How can I know how far my mission script is getting?
 This can be tough, here are some tips:

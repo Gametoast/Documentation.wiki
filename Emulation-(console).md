@@ -5,7 +5,7 @@ The console versions of Star Wars Battlefront 2 have been confirmed to work well
 1. [xemu](https://xemu.app/)
 
 ## Extracting original game from ISO
-We can use Windows 10 to extract the game contents (iso file).
+We can use Windows 10 to extract the game contents (iso file; PSP PS2).
 1. Right click on game ISO, select 'Mount'
 1. Once mounted, drag and drop the contents of the mounted iso to a folder called 'StarWarsBattlefront2' ( or 'StarWarsBattlefront' if you're targeting SWBF1 [2004])
 
@@ -13,13 +13,20 @@ We can use Windows 10 to extract the game contents (iso file).
 When modding, we'll end up modifying the game files under _LVL_XBOX,_LVL_PSP, or _LVL_PS2 (unless you are doing an XBOX DLC mod). And if we want to play the game with these changes, we'll (usually) need to build an image for the emulator to play.
 
 ## xemu 
-When using xemu, it is necessary to use the 'XDVDMulleter' program to create a playable ISO in the emulator.
+When using xemu, it is necessary to use 'XDVDMulleter' (or [extract-xiso](https://github.com/XboxDev/extract-xiso) ) to create a playable ISO in the emulator.
+### XDVDMulleter 
 There are several options when using the XDVDMulleter program. The following steps have been confirmed to work for creating a playable ISO for the emulator.
 1. Click Build/Rebuild an ISO 
 1. Select 'Local Folder', input folder path
 1. Create Standard XBOX 1 ISO (no XBE checks)
 1. Optimise for Disk size (DVD5), select 'Qwix Style Opt'
 1. Make ISO 
+
+### extract-xiso
+It's actually easier to use [extract-xiso](https://github.com/XboxDev/extract-xiso). Download the program and use the command line command (or create a .bat file with):
+1.  ```extract-xiso.exe -c <FolderName>```
+
+To quickly create a working XBOX ISO.
   
 ## PCSX2 
 An ISO program such as 'ImgBurn' can be used to make an ISO file playable on the emulator.

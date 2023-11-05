@@ -24,9 +24,8 @@ There are several options when using the XDVDMulleter program. The following ste
 
 ### extract-xiso
 It's actually easier to use [extract-xiso](https://github.com/XboxDev/extract-xiso). Download the program and use the command line command (or create a .bat file with):
-1.  ```extract-xiso.exe -c <FolderName>```
-
-To quickly create a working XBOX ISO.
+ * Extract ISO: ```extract-xiso.exe -x StarwarsBattlefront2.iso```
+ * Create ISO:  ```extract-xiso.exe -c <FolderName>```
   
 ## PCSX2 
 An ISO program such as 'ImgBurn' can be used to make an ISO file playable on the emulator.

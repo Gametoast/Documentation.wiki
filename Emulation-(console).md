@@ -5,7 +5,7 @@ The console versions of Star Wars Battlefront 2 have been confirmed to work well
 1. [xemu](https://xemu.app/)
 
 ## Extracting original game from ISO
-We can use Windows 10 to extract the game contents (iso file; PSP PS2).
+We can use Windows 10 to extract the game contents (PSP & PS2).
 1. Right click on game ISO, select 'Mount'
 1. Once mounted, drag and drop the contents of the mounted iso to a folder called 'StarWarsBattlefront2' ( or 'StarWarsBattlefront' if you're targeting SWBF1 [2004])
 

@@ -14,6 +14,7 @@ When modding, we'll end up modifying the game files under _LVL_XBOX,_LVL_PSP, or
 
 ## xemu 
 When using xemu, it is necessary to use 'XDVDMulleter' (or [extract-xiso](https://github.com/XboxDev/extract-xiso) ) to create a playable ISO in the emulator.
+ * Check out our XEMU Setup page [here](https://github.com/Gametoast/Documentation/wiki/XEMU-Setup)
 ### XDVDMulleter 
 There are several options when using the XDVDMulleter program. The following steps have been confirmed to work for creating a playable ISO for the emulator.
 1. Click Build/Rebuild an ISO 

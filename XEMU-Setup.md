@@ -21,3 +21,9 @@ First, there are a few things that you will want to do:
  * You can use this to transfer DLC files onto your XEMU and launch the DLC installers.
  * If you have other apps on your Modded OG XBOX you can copy them from there and over onto onto your XEMU HDD using this.
  * You can use this to launch XBMC to configure Video settings (Widescreen, 720p)
+
+
+## Building an ISO for XBOX SWBFII
+If you are modding the base game using the alt-addon system or otherwise wish to create a working xbox iso for SWBFII you can use [extract-xiso](https://github.com/XboxDev/extract-xiso) to quickly create (or extract the contents of) an xbox iso (takes about 20 seconds on my fast SSD).
+ * Extract ISO: ```extract-xiso.exe -x StarwarsBattlefront2.iso```
+ * Create ISO: ```extract-xiso.exe -c <FolderName>```

@@ -21,8 +21,6 @@ This is a space to post and link to documentation related to modding Star Wars B
 
 [SWBF Gamers Home Page (SWBF 2004)](http://www.swbfgamers.com/)
 
-
-
 ## Star Wars Battlefront II (2005) Forums
 [All You Need To Know Modding SWBFII (2005)](https://gametoast.com/viewtopic.php?f=27&t=13806) **You NEED to be familiar with this one**
 
@@ -36,6 +34,10 @@ This is a space to post and link to documentation related to modding Star Wars B
 
 ## Official support for Star Wars Games
 https://support.starwars.com/hc/en-us/articles/360000693226-Where-can-I-find-updates-and-patches-for-STAR-WARS-games-  (use firefox to access the links)
+
+## More Wikis online docs
+[schlechtwetterfront wiki](https://schlechtwetterfront.github.io/)
+
 
 ## Discord servers
 GT community https://discord.gg/ZhVwGF6s

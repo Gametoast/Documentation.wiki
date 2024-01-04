@@ -67,4 +67,5 @@ _'**How to Count**' == 'Best Guess as how to count'_
 |SetMemoryPoolSize("Weapon",wpnCnt)| 1 per dude | 135
 
 
-_** Check the Modtools debugger exe log file for suggestions on memory pool sizes._
+* Check the Modtools debugger exe log file for suggestions on memory pool sizes.
+* [Memory pool Video Tutorial](https://www.youtube.com/watch?v=LVhKMDW22AY&t=1882s)

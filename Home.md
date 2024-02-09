@@ -38,8 +38,16 @@ https://support.starwars.com/hc/en-us/articles/360000693226-Where-can-I-find-upd
 ## More Wikis online docs
 [schlechtwetterfront wiki](https://schlechtwetterfront.github.io/)
 
+## Where to Get SWBF2 PC Mods
+https://www.moddb.com/games/star-wars-battlefront-ii
+
+https://www.gamefront.com/games/star-wars-battlefront-2
+
+## Where to Get SWBF2 XBOX Mods
+https://www.moddb.com/mods/star-wars-battlefront-2-xbox-mod-map-dlc-installers
 
 ## Discord servers
 GT community https://discord.gg/ZhVwGF6s
 
 SWBFII Console mods https://discord.gg/2h2fg5dX 
+

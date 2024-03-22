@@ -39,6 +39,11 @@ Execute("ScriptPreInit")
 Execute("ScriptInit")
 Execute("ScriptPostLoad")
 ```
+## Passing data between shell and ingame lua environments 
+ScriptCB_SaveMissionSetup and ScriptCB_SaveLoadMissionSetup (passes a table).
+
+For saving Galactic Conquest progress to a file, you have ScriptCB_SaveMetaGameState and ScriptCB_LoadMetaGameState (combined with a saveOP). 
+
 
 ### ReadDataFile
 The 'ReadDataFile' function reads in a file's contents into the game space it can add new items into the environment as well as replace items in the environment. 

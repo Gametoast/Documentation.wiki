@@ -31,9 +31,9 @@
 * [XSI SoftImage training viodeos](https://www.youtube.com/@AceOneOne)
 * [Commander Fett](https://www.youtube.com/@CommanderFett49)
 * [Rogue Knight ](https://www.youtube.com/watch?v=F1nnrZoS-zU)
-
-## Schlechtwetterfront BF2 Videos
 * [Schlechtwetterfront](https://www.youtube.com/@ANDEWEGET/videos)
+
+## Schlechtwetterfront unlisted BF2 tutorial Videos 
 * [Schlechtwetterfront; SWBF II ZeroEngine - Character Enveloping (2/3)](http://www.youtube.com/watch?v=3o2BBHw0LSk)
 * [Schlechtwetterfront; SWBF II ZeroEngine - Character Enveloping (3/3)](http://www.youtube.com/watch?v=5KZNnNVDXNI)
 * [Schlechtwetterfront; Quick Introduction To Layout Customisation In Softimage](http://www.youtube.com/watch?v=_7VHZvg-U_c)

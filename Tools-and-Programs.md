@@ -4,7 +4,7 @@ Here is an incomplete list:
 |Tool/Program| Description|
 |----|------------|
 |[BF2 Mod Tools](https://www.moddb.com/games/star-wars-battlefront-ii/downloads/swbf2-mod-tools-sdk-2020)|Modtools needed to create SWBF2 mods|
-|BF1 Mod Tools| Look for BFBuilder over on [SWBFGamers](https://www.swbfgamers.com/) |
+|BF1 Mod Tools| Modtools needed for BF1 mods. Look for BFBuilder over on [SWBFGamers](https://www.swbfgamers.com/) |
 |[MSH Viewer](https://www.gamefront.com/games/star-wars-battlefront-2/file/swbf-msh-viewer-1)| Neat tool that lets you inspect the different models (.msh files) used in SWBF I && II|
 |[MSH viewer openGL](https://github.com/Gametoast/MeshViewer_OpenGL)| another .msh file viewer|
 |[ZeroMunge](https://github.com/Gametoast/ZeroMunge)|Build Tool replacement (VisualMunge.exe improvement)|

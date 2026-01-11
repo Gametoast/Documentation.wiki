@@ -26,4 +26,21 @@
 * [Jedi moose](https://www.youtube.com/@jedimoose32)
 * [BK2 Modder](https://www.youtube.com/@BK2Modder)
 * [Marth ](https://www.youtube.com/@Marth8880)
+* [Anthony BF2](https://www.youtube.com/@BF2Anthony)
 * [Phantom](https://www.youtube.com/@the_Dark_Phantom)
+* [XSI SoftImage training viodeos](https://www.youtube.com/@AceOneOne)
+* [Commander Fett](https://www.youtube.com/@CommanderFett49)
+* [Rogue Knight ](https://www.youtube.com/watch?v=F1nnrZoS-zU)
+
+## Schlechtwetterfront BF2 Videos
+* [Schlechtwetterfront](https://www.youtube.com/@ANDEWEGET/videos)
+* [Schlechtwetterfront; SWBF II ZeroEngine - Character Enveloping (2/3)](http://www.youtube.com/watch?v=3o2BBHw0LSk)
+* [Schlechtwetterfront; SWBF II ZeroEngine - Character Enveloping (3/3)](http://www.youtube.com/watch?v=5KZNnNVDXNI)
+* [Schlechtwetterfront; Quick Introduction To Layout Customisation In Softimage](http://www.youtube.com/watch?v=_7VHZvg-U_c)
+* [Schlechtwetterfront; Time Is Money - The Making Of](http://www.youtube.com/watch?v=I-vIoetolUk)
+* [Schlechtwetterfront; UV Mapping I - The Basics](http://www.youtube.com/watch?v=7MKB5eYueUQ)
+* [Schlechtwetterfront; UV Mapping II: The Texture Editor](http://www.youtube.com/watch?v=ED9UjOqszpU)
+* [Schlechtwetterfront; ZeroEngine - Basic Flyer Setup](http://www.youtube.com/watch?v=T7dHFNnv2zw)
+* [Schlechtwetterfront; ZeroEngine - Basic Hover Setup](http://www.youtube.com/watch?v=LpNysw9i4Yg)
+* [Schlechtwetterfront; About Rendermap and Ultimapper](http://www.youtube.com/watch?v=qlj780lOcd8)
+

@@ -21,9 +21,9 @@
 
 
 ## YouTube Channels containing Modding tutorials
-[Shaymin](https://www.youtube.com/@LonelyDragonModding)
-[BAD-AL](https://www.youtube.com/@BAD-AL-mods)
-[Jedi moose](https://www.youtube.com/@jedimoose32)
-[BK2 Modder](https://www.youtube.com/@BK2Modder)
-[Marth ](https://www.youtube.com/@Marth8880)
-[Phantom](https://www.youtube.com/@the_Dark_Phantom)
+* [Shaymin](https://www.youtube.com/@LonelyDragonModding)
+* [BAD-AL](https://www.youtube.com/@BAD-AL-mods)
+* [Jedi moose](https://www.youtube.com/@jedimoose32)
+* [BK2 Modder](https://www.youtube.com/@BK2Modder)
+* [Marth ](https://www.youtube.com/@Marth8880)
+* [Phantom](https://www.youtube.com/@the_Dark_Phantom)

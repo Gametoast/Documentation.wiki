@@ -13,6 +13,10 @@ For this it depends on which part of development you are doing.
 * XEMU is easier to develop against when creating an entirely new ISO (you can use [extract-xiso](https://github.com/XboxDev/extract-xiso) to create the image); but you can also develop an installer if you FTP the files to the XEMU HDD.
 * You can also boot an image with XEMU and FTP stuff to the HDD like in [this video](https://www.youtube.com/watch?v=RdnhiXPdlgE).
 
+
+## Does the Xbox version of BF2 produce a debug log like PC?
+* Not by default, but you can patch your default.xbe file to [enable logging on OG Xbox hardware](https://github.com/BAD-AL/SWBF2_Xbox_mod_effort/tree/master/ConsoleDebugging/patch_xbox_xbe_for_logging). (new 5/6/2026)
+
 ## How can I know how far my mission script is getting?
 This can be tough, here are some tips:
 * If the mission lua isn't in the mission.lvl file then you will see an immediate crash.

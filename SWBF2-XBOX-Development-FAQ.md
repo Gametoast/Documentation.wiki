@@ -25,6 +25,7 @@ This can be tough, here are some tips:
 
 ## How do I debug my loadscreen hang?
 Loadscreen hangs often occur due to running out of memory. Try the following:
+* Use the logging patch mentioned above to inspect the `<GameFolder>\BFront2.log` for your print statements. (New 5/7/2026)
 * Check your world lvl size against [this list](https://github.com/BAD-AL/SWBF2_Xbox_mod_effort/wiki/Shipped-World-.lvl-sizes), try to get your map lvl size in the appropriate range for XBOX.
 * Reduce texture sizes. Max size texture on XBOX should typically be 512x512, you may want to make an exception in certain circumstances. In practice, 256x256 is fine.
 * Use the memory pool tuning technique [here](https://www.youtube.com/watch?v=LVhKMDW22AY&t=1882s)
